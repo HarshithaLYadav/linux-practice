@@ -1,0 +1,7 @@
+grapes   orange   banana   apple   melon
+duck     pigeon   eagle    crow    parrot
+
+black    blue     pink     liliac  red
+carrot   beans    potato   onion   garlic
+
+sushi    candy    oats     ramen   cake
